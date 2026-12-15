@@ -1,62 +1,33 @@
-# Submit your finished project
+# Awlawiya: final submission
 
-## Daily commits
-
-- Day 1: `STAGE = 1` → save to GitHub → new marked validation test and Python tests green. Begin README. Suggested message: `Day 1: build the model API`.
-- Day 2: `STAGE = 2` → save to GitHub → Python tests, Docker Compose smoke, and actual port/title check green. Keep the evidence URL.
-- Day 3: `STAGE = 3` → make the controlled threshold regression → save and capture a red run → repair → review → save and capture green. Do not alter a test to hide the failure.
-
-For the branch name use `workshop/<your-id>` with letters, digits, underscores, or hyphens. Check the commit hash on each run. The same notebook path is used every day: `notebooks/Awlawiya.ipynb`.
-
-## End-of-workshop handoff
-
-1. Ensure the PR has review evidence, including a concrete comment and your response. Record it in the notebook's `REVIEW.md` file cell. Merge after green only. GitHub only enforces this automatically where branch protection is supported and set up.
-2. Wait for the verified commit on `main`. Create a release using a **new** tag in the form `vMAJOR.MINOR.PATCH`, such as `v1.0.0` or `v1.0.1`, targeting that exact commit. Keep any descriptive text in the release title. Never re-use or move a release tag to hide a failure.
-3. Open the tag's Actions run. Verify both **Publish the checked image** and **Run published image in temporary staging**. Copy the source commit, image reference with `@sha256:…`, and the staging job link. This is not a live production URL.
-4. Submit one set of links: your repository and notebook, the reviewed PR, red and repaired runs, Compose verification, GitHub release, staging evidence, package and digest, and the run containing the Stage 3 artifact. Download and retain the artifact because Actions retention is finite. If package access is private, explicitly grant the instructor read access where permitted.
-5. In two sentences explain one engineering choice and one limitation before deploying to production.
-
-## Acceptance checklist (no separate assignment)
-
-| Goal | Evidence |
+| Field | Value |
 |---|---|
-| REST | Valid 200, invalid 422, degraded 503, OpenAPI contract |
-| Docker and Compose | Real HTTP smoke, live `127.0.0.1:8081` mapping, and non-empty OCI image title |
-| Unit, integration, model behavior | Test reports with threshold, contract and fixed prediction cases |
-| CI/CD | Red and repaired commit checks, published digest verified in staging |
-| Architecture and settings | Independent prediction rule, JSON adapter, configurable model path |
-| Code quality | Review comment and Ruff, mypy and pytest results |
-| Final service | Same notebook and reproducible project artifact, with one release |
+| Name / trainee ID | Mathayel · _ID_ |
+| Repository | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version |
+| ID of the last verified commit on `main` | _pending (after review and merge)_ |
+| Final notebook | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/notebooks/Awlawiya.ipynb |
+| README | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/README.md |
+| Rubric compliance matrix | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/docs/RUBRIC_COMPLIANCE.md |
+| ARCHITECTURE.md | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/ARCHITECTURE.md |
+| Reviewed pull request | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/pull/1 (reviewed by Bi38in: line comments on the threshold rule and the compile step; final approval pending) |
+| Intended red run | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49623164481 (commit `a96c1b9`, `test_threshold_boundary` failed) |
+| Green run after the fix | _add link_ |
+| Compose evidence | run https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49607584759 · SHA `ba02c8f` · HTTP: `PASS normal`, `PASS high`, `PASS invalid request=422` · port `127.0.0.1:8081` · title `Awlawiya Priority Service` |
+| Release and tag | _not created yet: waiting for the human review before merge_ |
+| Staging link and HTTP result | _not run_ |
+| Full GHCR image reference (`@sha256`) | _digest not produced_ |
+| Run containing `awlawiya-stage-3` | _add link (first fully green Stage 3 run)_ |
+| An engineering decision I made | I kept the priority rule in `app/domain.py`, separate from HTTP and the model file. Because of that, a one-character change (`>=` → `>`) was caught by a unit test that needs no server, Docker or model (red run above). |
+| A limitation to address before production | Every test uses fixed synthetic tickets, so they prove the service behaves as designed, but not that the model is accurate or fair on real tickets. There's also no authentication and no drift monitoring. |
 
-Use the [evidence rubric and short example](RUBRIC.md) to check your handoff before sending.
+**Notes**
+- Colab couldn't link to GitHub, so I used the approved fallback (download the `.ipynb` and upload it to `notebooks/` on `workshop/mathayel`).
+- Day 1 evidence: https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49602779221 (commit `59e0513`, 10 passed).
+- If something is still pending at submission time, it's because the review hasn't happened yet, not because the service failed.
 
-## Check reviewer access before submitting
-
-- Check that your instructor can open the final notebook, reviewed PR and Actions runs, and download `awlawiya-stage-3`. If your repository or package is private, your own login does not prove the reviewer has access. Use the access route your instructor approves; do not make your project public or upgrade your plan to fix access. [GitHub artifact download requirements](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)
-- If the instructor approves an offline handoff, submit one evidence ZIP through the approved channel: the final notebook, README, ARCHITECTURE.md, downloaded Stage 3 artifact, and relevant test and smoke logs with their commit SHA. Include the same handoff form. Remove secrets or personal data. A ZIP helps the instructor review your work; it does not prove a registry publish or a hosted staging run.
-- If your own release is blocked, report the actual outcome. For example: `Release: v1.0.0; Publish: blocked (registry permission); Digest: not produced; Staging: not run; My workflow: <run URL>.` If the instructor provides a separate demonstration, label it as instructor evidence, not your release.
-
-## Copyable handoff
-
-Fill in your own links. Submit one handoff in the channel your instructor announces. Keep access private unless your instructor has explicitly allowed publication.
-
-For **Compose verification**, use your Day 2 or Stage 3 Actions run if both **Run Compose acceptance** and **Verify the Day 2 port and image label** passed. Copy the actual results from that run. If it is already linked elsewhere in the form, you can reuse it. The separate staging field is for testing the published image.
-
-```text
-Name or learner ID:
-My GitHub repository:
-Final main commit SHA:
-Final notebook:
-README:
-ARCHITECTURE.md:
-Reviewed pull request:
-Expected red Actions run:
-Repaired green Actions run:
-Compose verification (run URL, commit SHA, HTTP smoke result, host port mapping, image title):
-Release and tag (include a blocker and your run URL if applicable):
-Staging run and HTTP smoke result:
-Exact GHCR image reference with @sha256:
-Actions run containing awlawiya-stage-3:
-One engineering decision:
-One limitation before production:
-```
+**Five-point check before sending**
+- [x] The service runs and returns the expected cases (200 / 422 / 503)
+- [x] The Compose run proves the result, the port and the title
+- [ ] The tested version and the release match the correct commit (_after merge and tag_)
+- [x] There is evidence of a human review (PR #1, Bi38in's comments; record `accept` after approval)
+- [ ] The reviewer can open every link and the artifact
