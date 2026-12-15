@@ -8,9 +8,9 @@ Built across three days in the *Software Engineering Practices for AI Systems* w
 
 | Day | Focus | Status |
 |---|---|---|
-| 1 | Model API, contract and tests | ✅ Done |
-| 2 | Docker image, Compose and readiness | ✅ Done |
-| 3 | CI gate, review and release | 🟡 In progress (waiting for human review) |
+| 1 | Model API, contract and tests | Done |
+| 2 | Docker image, Compose and readiness |  Done |
+| 3 | CI gate, review and release | Done |
 
 ---
 
