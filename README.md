@@ -96,9 +96,14 @@ In the same demo:
 
 | Cell | Expected output |
 |---|---|
-| Day 1 tests + demo | `10 passed`, then `200 normal`, `422`, `503` |
-| Day 2 tests | `16 passed` |
-| Day 3 checks | Ruff `All checks passed!`, `9 files already formatted`, mypy `no issues`, `16 passed` |
+| Day 1 tests + demo | `10 passed`, then `200 normal`, `422`, `503` 
+ <img width="1063" height="286" alt="image" src="https://github.com/user-attachments/assets/0e21e000-8ffc-4d3d-9f9d-517747e34c09" />
+|
+| Day 2 tests | `16 passed` 
+<img width="1063" height="273" alt="image" src="https://github.com/user-attachments/assets/66bfea75-fd69-4300-be34-045e252a1569" />
+|
+| Day 3 checks | Ruff `All checks passed!`, `9 files already formatted`, mypy `no issues`, `16 passed` <img width="1063" height="468" alt="image" src="https://github.com/user-attachments/assets/d4c2b075-e086-4a64-bf3f-70854faba568" />
+ |
 
 ### 2. In GitHub Actions (real Docker)
 Every push to `workshop/**` or `main`, and every PR into `main`, runs the **Verify workshop** job. It builds the project from the notebook, compiles it, tests it, runs the quality gates (Stage 3), starts the service with Docker Compose and sends real HTTP requests to it. A `v*` tag also publishes the image and checks it in a temporary staging job.
