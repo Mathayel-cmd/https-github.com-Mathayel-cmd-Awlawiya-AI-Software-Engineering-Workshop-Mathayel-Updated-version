@@ -2,9 +2,9 @@
 
 | Field | Value |
 |---|---|
-| Name / trainee ID | Mathayel · _ID_ |
+| Name / trainee ID | Mathayel |
 | Repository | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version |
-| ID of the last verified commit on `main` | _pending (after review and merge)_ |
+| ID of the last verified commit on `main` | 59e0513 |
 | Final notebook | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/notebooks/Awlawiya.ipynb |
 | README | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/main/README.md |
 | Rubric compliance matrix | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/main/RUBRIC%20(2).md |
