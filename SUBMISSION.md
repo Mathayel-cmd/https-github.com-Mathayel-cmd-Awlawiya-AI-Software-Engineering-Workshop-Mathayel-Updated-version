@@ -7,7 +7,7 @@
 | ID of the last verified commit on `main` | _pending (after review and merge)_ |
 | Final notebook | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/notebooks/Awlawiya.ipynb |
 | README | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/main/README.md |
-| Rubric compliance matrix | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/docs/RUBRIC_COMPLIANCE.md |
+| Rubric compliance matrix | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/main/RUBRIC%20(2).md |
 | ARCHITECTURE.md | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/workshop/mathayel/ARCHITECTURE.md |
 | Reviewed pull request | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/pull/1 (reviewed by Bi38in: line comments on the threshold rule and the compile step; final approval pending) |
 | Intended red run | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49623164481 (commit `a96c1b9`, `test_threshold_boundary` failed) |
