@@ -1,0 +1,22 @@
+:root{font:18px system-ui,sans-serif;color:#132b44;background:#eaf3f7;--navy:#102840;--teal:#006760;--line:#c8dce2}
+*{box-sizing:border-box}body{margin:0}nav,header,main{padding-inline:max(5vw,calc((100vw - 1150px)/2));}
+nav{display:flex;flex-wrap:wrap;gap:1rem;background:#102840;padding-block:.85rem}nav a{color:white}
+.cover{background:linear-gradient(145deg,#102840,#09565c);color:#fff;padding-block:2.6rem}
+h1,h2{line-height:1.08;margin:.45rem 0 .7rem}h1{font-size:clamp(2.5rem,6vw,4.7rem)}
+h2{font-size:clamp(1.55rem,3.4vw,2.65rem)}p,aside{line-height:1.45}
+small{font-weight:700;letter-spacing:.12em;font-size:.72rem}
+main{padding-block:1.3rem}.index{display:flex;flex-wrap:wrap;gap:.4rem}
+.index a{padding:.32rem .45rem;border:1px solid #8cb6bc;border-radius:7px;color:white;text-decoration:none}
+.slide,.panel{background:white;border:1px solid var(--line);border-radius:16px;margin:0 0 1.1rem;padding:clamp(1.1rem,5vw,3rem)}
+.slide{min-height:min(68vh,480px);scroll-margin-top:1rem}
+.slide p,.slide aside{font-size:clamp(1rem,2.15vw,1.44rem)}
+aside{background:#e5f5f2;border-inline-start:4px solid var(--teal);padding:.7rem 1rem;margin:1rem 0}
+a{color:var(--teal);font-weight:700}a:focus-visible{outline:3px solid #be6a04;outline-offset:3px}
+@media print{nav,.cover .index{display:none}body{background:white}.cover{color:black;background:white;padding:0}.slide{break-inside:avoid;break-after:page;min-height:auto;border:0}.slide a{color:black}main{padding:0}.cover h1{font-size:2rem}}
+.deck-controls{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin:0 0 1rem}
+[hidden]{display:none!important}.deck-controls button{font:inherit;background:white;color:var(--navy);border:1px solid var(--line);border-radius:8px;padding:.46rem .65rem;cursor:pointer}
+.deck-controls button:disabled{opacity:.5;cursor:default}
+.presenting .slide{min-height:max(340px,55vh)}
+@media print{.deck-controls,[hidden].deck-controls{display:none!important}.slide[hidden]{display:block!important}}
+@page{size:A4 landscape;margin:12mm}
+@media print{.cover{display:none}.slide{margin:0;padding:22mm 14mm;break-after:page}.slide:last-of-type{break-after:auto}main{padding:0}}
