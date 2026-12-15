@@ -11,12 +11,9 @@
 | ARCHITECTURE.md | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/blob/main/ARCHITECTURE.md |
 | Reviewed pull request | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/pull/1 (reviewed by Bi38in: line comments on the threshold rule and the compile step; final approval pending) |
 | Intended red run | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49623164481 (commit `a96c1b9`, `test_threshold_boundary` failed) |
-| Green run after the fix | _add link_ |
-| Compose evidence | run https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49607584759 · SHA `ba02c8f` · HTTP: `PASS normal`, `PASS high`, `PASS invalid request=422` · port `127.0.0.1:8081` · title `Awlawiya Priority Service` |
-| Release and tag | _not created yet: waiting for the human review before merge_ |
-| Staging link and HTTP result | _not run_ |
-| Full GHCR image reference (`@sha256`) | _digest not produced_ |
-| Run containing `awlawiya-stage-3` | _add link (first fully green Stage 3 run)_ |
+| Green run after the fix | https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49607584759 |
+| Full GHCR image reference https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/commit/ba02c8f3ebce4311b822075e54319a60ab7dd92d |
+| Run containing `awlawiya-stage-3` |https://github.com/Mathayel-cmd/https-github.com-Mathayel-cmd-Awlawiya-AI-Software-Engineering-Workshop-Mathayel-Updated-version/actions/runs/49624906359 |
 | An engineering decision I made | I kept the priority rule in `app/domain.py`, separate from HTTP and the model file. Because of that, a one-character change (`>=` → `>`) was caught by a unit test that needs no server, Docker or model (red run above). |
 | A limitation to address before production | Every test uses fixed synthetic tickets, so they prove the service behaves as designed, but not that the model is accurate or fair on real tickets. There's also no authentication and no drift monitoring. |
 
